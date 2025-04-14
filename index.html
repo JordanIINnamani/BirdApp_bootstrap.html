@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A heartfelt celebration of birds and their magical flight abilities">
+    <title>The Bird Page - Where Feathers Meet Sky</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Personal touches -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --sky-blue: #87CEEB;
+            --sunset-orange: #FF7F50;
+            --tree-green: #2E8B57;
+            --twilight-purple: #663399;
+            --feather-gray: #F8F9FA;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom, var(--sky-blue), var(--feather-gray));
+            min-height: 100vh;
+        }
+        
+        .handwritten {
+            font-family: 'Caveat', cursive;
+        }
+        
+        .bird-card {
+            transition: transform 0.3s ease-in-out;
+            border: 3px solid var(--tree-green);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        .bird-card:hover {
+            transform: translateY(-5px) rotate(2deg);
+        }
+        
+        .nav-link:hover {
+            text-decoration: underline wavy var(--sunset-orange);
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: linear-gradient(to bottom, var(--twilight-purple), #1a1a1a);
+                color: #fff;
+            }
+            
+            .bird-card {
+                border-color: var(--sky-blue);
+            }
+        }
+    </style>
+</head>
+<body class="d-flex flex-column h-100">
+    <a href="#main-content" class="visually-hidden-focusable btn btn-primary skip-link">Skip to main content</a>
+    
+    <!-- Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow">
+        <div class="container">
+            <a class="navbar-brand handwritten fs-3" href="#">🕊️ Bird Friends</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-shrink-0 py-5" id="main-content">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 text-center mb-4 handwritten text-primary">
+                        Welcome to My Feathered World
+                    </h1>
+                    
+                    <div class="bird-card p-4 mb-5 bg-white shadow">
+                        <p class="lead">
+                            Hi there! I'm Jordan Nnamani, and ever since I was little, birds have been my favorite 
+                            storytellers. There's something magical about how they dance with the wind, don't you think? 
+                            This website is my love letter to their aerial ballet.
+                        </p>
+                        
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/House_sparrow04.jpg" 
+                             alt="A curious house sparrow tilting its head, as if asking a question"
+                             class="img-fluid rounded-3 my-4 shadow"
+                             loading="lazy">
+                             
+                        <div class="alert alert-info mt-4">
+                            <p class="mb-0">
+                                Did you know? A hummingbird's wings can beat up to 200 times per second! 
+                                That's just one of the countless wonders I want to share with you here.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-auto bg-dark text-white-50 py-4">
+        <div class="container text-center">
+            <p class="mb-0 handwritten fs-5">
+                Made with 🪶 and ☕ by Jordan<br>
+                <small class="text-muted">© 2025 Flights of Fancy</small>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
