@@ -1,126 +1,194 @@
 <!DOCTYPE html>
-<html lang="en" class="h-100">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A heartfelt celebration of birds and their magical flight abilities">
-    <title>The Bird Page - Where Feathers Meet Sky</title>
-    
-    <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Personal touches -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --sky-blue: #87CEEB;
-            --sunset-orange: #FF7F50;
-            --tree-green: #2E8B57;
-            --twilight-purple: #663399;
-            --feather-gray: #F8F9FA;
-        }
-        
-        body {
-            font-family: 'Poppins', sans-serif;
-            background: linear-gradient(to bottom, var(--sky-blue), var(--feather-gray));
-            min-height: 100vh;
-        }
-        
-        .handwritten {
-            font-family: 'Caveat', cursive;
-        }
-        
-        .bird-card {
-            transition: transform 0.3s ease-in-out;
-            border: 3px solid var(--tree-green);
-            border-radius: 15px;
-            overflow: hidden;
-        }
-        
-        .bird-card:hover {
-            transform: translateY(-5px) rotate(2deg);
-        }
-        
-        .nav-link:hover {
-            text-decoration: underline wavy var(--sunset-orange);
-        }
-        
-        @media (prefers-color-scheme: dark) {
-            body {
-                background: linear-gradient(to bottom, var(--twilight-purple), #1a1a1a);
-                color: #fff;
-            }
-            
-            .bird-card {
-                border-color: var(--sky-blue);
-            }
-        }
-    </style>
+    <meta name="description" content="A modern field companion for birders who want to log, learn, and listen.">
+    <title>Aviary Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="d-flex flex-column h-100">
-    <a href="#main-content" class="visually-hidden-focusable btn btn-primary skip-link">Skip to main content</a>
-    
-    <!-- Bootstrap Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow">
-        <div class="container">
-            <a class="navbar-brand handwritten fs-3" href="#">🕊️ Bird Friends</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <main class="flex-shrink-0 py-5" id="main-content">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <h1 class="display-4 text-center mb-4 handwritten text-primary">
-                        Welcome to My Feathered World
-                    </h1>
-                    
-                    <div class="bird-card p-4 mb-5 bg-white shadow">
-                        <p class="lead">
-                            Hi there! I'm Jordan Nnamani, and ever since I was little, birds have been my favorite 
-                            storytellers. There's something magical about how they dance with the wind, don't you think? 
-                            This website is my love letter to their aerial ballet.
-                        </p>
-                        
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/House_sparrow04.jpg" 
-                             alt="A curious house sparrow tilting its head, as if asking a question"
-                             class="img-fluid rounded-3 my-4 shadow"
-                             loading="lazy">
-                             
-                        <div class="alert alert-info mt-4">
-                            <p class="mb-0">
-                                Did you know? A hummingbird's wings can beat up to 200 times per second! 
-                                That's just one of the countless wonders I want to share with you here.
-                            </p>
+    <header class="nav-shell">
+        <div class="logo">Aviary Atlas</div>
+        <nav aria-label="Primary">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#insights">Insights</a></li>
+                <li><a href="#log">Log</a></li>
+                <li><a href="#feed">Live Feed</a></li>
+            </ul>
+        </nav>
+        <button class="btn ghost">Download Field Kit</button>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <p class="eyebrow">Field Season · 2025</p>
+                <h1>Track the songs, stories, and skies that move you.</h1>
+                <p class="lede">
+                    Build a living journal of every sighting, complete with audio cues, micro-climate notes,
+                    and a community radar that updates in real time.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn primary">Start a Log</button>
+                    <button class="btn secondary">Listen to Field Notes</button>
+                </div>
+                <div class="hero-stats">
+                    <article>
+                        <p class="stat">432</p>
+                        <span>Active logs</span>
+                    </article>
+                    <article>
+                        <p class="stat">28</p>
+                        <span>Regions mapped</span>
+                    </article>
+                    <article>
+                        <p class="stat">156 hrs</p>
+                        <span>Audio captured</span>
+                    </article>
+                </div>
+            </div>
+            <div class="hero-media">
+                <img src="https://images.unsplash.com/photo-1501706362039-c06b2d715385?auto=format&fit=crop&w=900&q=80" alt="Close shot of a small bird perched on a textured branch" loading="lazy">
+                <div class="media-card">
+                    <p>Tonight's peak</p>
+                    <h3>Merlin chorus over Cedar Loop</h3>
+                    <small>Soundscape expected at 21:13</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="insights" id="insights">
+            <div class="section-head">
+                <p class="eyebrow">Daily snapshots</p>
+                <h2>Stay in sync with migration sparks.</h2>
+                <p class="lede">
+                    Curated cues that highlight trend shifts, winds, and species you should keep an ear out for today.
+                </p>
+            </div>
+            <div class="card-grid">
+                <article class="insight-card">
+                    <p class="card-label">Wind alert</p>
+                    <h3>Gulf Stream tailwinds resume</h3>
+                    <p>Expect warblers drifting inland by dawn. Keep low-frequency mics armed.</p>
+                    <span>Tri-county · 04:00 - 08:30</span>
+                </article>
+                <article class="insight-card">
+                    <p class="card-label">Hotspot</p>
+                    <h3>Urban canopy bloom</h3>
+                    <p>Roof gardens drawing swifts. Ideal for rooftop watchers armed with binocular mics.</p>
+                    <span>Riverbend Block 9 · Sunset</span>
+                </article>
+                <article class="insight-card">
+                    <p class="card-label">Species to watch</p>
+                    <h3>Scarlet Tanager pairs</h3>
+                    <p>Pairs calling in descending trills. Log split sightings to support breeding study.</p>
+                    <span>Greenway Reserve · All day</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="log" id="log">
+            <div class="section-head">
+                <p class="eyebrow">Field log</p>
+                <h2>Capture every sighting before it fades.</h2>
+                <p class="lede">
+                    Add contextual clues like habitat mood, wind feel, and community tags to enrich each entry.
+                </p>
+            </div>
+            <div class="log-grid">
+                <form id="birdForm" novalidate>
+                    <div class="form-group">
+                        <label for="observerName">Observer</label>
+                        <input id="observerName" name="observerName" type="text" placeholder="Jordan Nnamani" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="observerEmail">Email</label>
+                        <input id="observerEmail" name="observerEmail" type="email" placeholder="jordan@example.com" required>
+                    </div>
+                    <div class="form-split">
+                        <div class="form-group">
+                            <label for="birdType">Species</label>
+                            <input id="birdType" name="birdType" type="text" placeholder="Northern Parula" required>
                         </div>
+                        <div class="form-group">
+                            <label for="sightingDate">Date</label>
+                            <input id="sightingDate" name="sightingDate" type="date" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Location</label>
+                        <input id="location" name="location" type="text" placeholder="Cedar Loop - Marker 5">
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">Field notes</label>
+                        <textarea id="notes" name="notes" rows="3" placeholder="Describe behavior, calls, or weather cues."></textarea>
+                    </div>
+                    <button class="btn primary" type="submit">Save observation</button>
+                    <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+                <div class="log-aside">
+                    <h3>Protocol tips</h3>
+                    <ul>
+                        <li>Annotate calls with relative volume (soft, mid, piercing).</li>
+                        <li>Include wind feel and canopy texture when possible.</li>
+                        <li>Tag climate anomalies for cross-season studies.</li>
+                        <li>Sync your recorder before dusk to avoid drift.</li>
+                    </ul>
+                    <div class="aside-card">
+                        <p>Next sync window</p>
+                        <strong>20:45 · Cloud deck high</strong>
+                        <span>Ideal for capturing nocturnal flight calls.</span>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
+
+        <section class="live-feed" id="feed">
+            <div class="section-head">
+                <p class="eyebrow">Community radar</p>
+                <h2>Fresh audio drops from the field.</h2>
+                <p class="lede">We scan xeno-canto and surface the latest sparrow recordings so you can compare signatures.</p>
+            </div>
+            <div class="feed-header">
+                <p id="feed-status" class="status-pill" data-state="loading">Loading live clips…</p>
+                <button class="btn ghost" id="refresh-feed" type="button">Refresh feed</button>
+            </div>
+            <div id="bird-data" class="feed-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="journey">
+            <div class="section-head">
+                <p class="eyebrow">Season track</p>
+                <h2>Plot your next expedition.</h2>
+            </div>
+            <ol class="timeline">
+                <li>
+                    <strong>Week 1 · Coastal recon</strong>
+                    <p>Document shorebird staging behavior at dawn with directional mics.</p>
+                </li>
+                <li>
+                    <strong>Week 3 · Urban canopy</strong>
+                    <p>Partner with rooftop keepers to verify swift roost counts.</p>
+                </li>
+                <li>
+                    <strong>Week 5 · Highland drift</strong>
+                    <p>Deploy barometric sensors to capture sudden lift corridors.</p>
+                </li>
+            </ol>
+        </section>
     </main>
 
-    <footer class="mt-auto bg-dark text-white-50 py-4">
-        <div class="container text-center">
-            <p class="mb-0 handwritten fs-5">
-                Made with 🪶 and ☕ by Jordan<br>
-                <small class="text-muted">© 2025 Flights of Fancy</small>
-            </p>
-        </div>
+    <footer>
+        <p>Crafted with patience and field coffee · © 2025 Aviary Atlas</p>
     </footer>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js" defer></script>
 </body>
 </html>
